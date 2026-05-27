@@ -2,3 +2,4 @@ Hello Git
 second line
 work in feature1
 work in Master 2
+work in feature1 2
